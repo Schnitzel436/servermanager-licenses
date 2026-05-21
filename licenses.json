@@ -1,0 +1,12 @@
+{
+  "licenses": {
+    "LIZ-ABCD-1234": {
+      "allowed_versions": ["1.0", "1.2"],
+      "server_id": "NONE"
+    },
+    "LIZ-BOOST-9999": {
+      "allowed_versions": "ALL",
+      "server_id": "NONE"
+    }
+  }
+}
